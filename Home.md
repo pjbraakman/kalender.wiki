@@ -12,8 +12,8 @@ Welkom bij de kalender-wiki. De kalender is een Excel-sheet waarin op weken (ISO
 - activiteit invullen	
   - vul in kolom O een enkele dag, of begindag-einddag in
   - vul in de rechterkolom een omschrijving in
-  - :=> de dagen worden automatisch gehighlight
-  - dagnummers in de tekst tussen "|" en ":" worden ook gehighlight
+  - :=> de dagen worden automatisch gemarkeerd
+  - dagnummers in de tekst tussen "|" en ":" worden ook gemarkeerd
 - styling
   - styling kan in voorwaardelijke opmaak aangepast worden
   - hiervoor moet de bladbeveiliging tijdelijk worden opgeheven
