@@ -1,6 +1,6 @@
 Welcome to the kalender wiki!
 
-The wiki will explain the kalender Excel in Dutch. English text end here.
+The wiki will explain the kalender Excel in Dutch. English text ends here.
 
 Welkom bij de kalender-wiki. De kalender is een Excel-sheet waarin op weken (ISO) gebaseerde jaarkalenders gemaakt kunne  worden. Dit is heel eenvoudig. Zie de beschrijving op het "about" tabblad van de spreadsheet.
 
